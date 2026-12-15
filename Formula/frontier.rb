@@ -5,23 +5,23 @@
 class Frontier < Formula
   desc "Identity and authorization system"
   homepage "https://github.com/raystack/frontier"
-  version "0.123.1"
+  version "0.124.0"
   license "Apache 2.0"
 
   depends_on "git"
 
   on_macos do
     on_intel do
-      url "https://github.com/raystack/frontier/releases/download/v0.123.1/frontier_Darwin_x86_64.tar.gz"
-      sha256 "29b7062deba95b14d6410a2f3ee16130b6786023a459baeb0e88f10f1e6c47f2"
+      url "https://github.com/raystack/frontier/releases/download/v0.124.0/frontier_Darwin_x86_64.tar.gz"
+      sha256 "2cb50418386896202514dc4ee82be69297e6c7129443c3c9b8aade059e5b7431"
 
       def install
         bin.install "frontier"
       end
     end
     on_arm do
-      url "https://github.com/raystack/frontier/releases/download/v0.123.1/frontier_Darwin_arm64.tar.gz"
-      sha256 "43437a00a92aed6ad1522b84cd197b0fa9de10c5898d554a7189d8af2282e8d3"
+      url "https://github.com/raystack/frontier/releases/download/v0.124.0/frontier_Darwin_arm64.tar.gz"
+      sha256 "99cde19fe1e78e2499333397a1e853cfbdb9378530caad25ab03594b6796f38f"
 
       def install
         bin.install "frontier"
@@ -32,8 +32,8 @@ class Frontier < Formula
   on_linux do
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/raystack/frontier/releases/download/v0.123.1/frontier_Linux_arm64.tar.gz"
-        sha256 "a5266a60fa308003e60901509b314860d30dc0d1982c2723f2891c814139d5ae"
+        url "https://github.com/raystack/frontier/releases/download/v0.124.0/frontier_Linux_arm64.tar.gz"
+        sha256 "2be0d0a8d491f8786c04a5da555441e66097997c132a97d8f03e4ed00321636c"
 
         def install
           bin.install "frontier"
